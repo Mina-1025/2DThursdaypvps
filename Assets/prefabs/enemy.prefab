@@ -17,6 +17,7 @@ GameObject:
   - component: {fileID: 3445143599393719291}
   - component: {fileID: 2855400702534594164}
   - component: {fileID: 5815883985936529203}
+  - component: {fileID: 32675480481771596}
   m_Layer: 0
   m_Name: enemy
   m_TagString: Enemy
@@ -203,6 +204,21 @@ MonoBehaviour:
   flipXByMovement: 1
   spriteFacesRightByDefault: 0
   facingThreshold: 0.05
+--- !u!114 &32675480481771596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776548922624629997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7be70a8558d127642ad2d4693bfe7703, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyGrowthModule
+  healthDelta: 10
+  damageDelta: 2
+  moveSpeedDelta: 1
 --- !u!1 &1367180968462934934
 GameObject:
   m_ObjectHideFlags: 0
