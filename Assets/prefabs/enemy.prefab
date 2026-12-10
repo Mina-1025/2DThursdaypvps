@@ -18,6 +18,7 @@ GameObject:
   - component: {fileID: 2855400702534594164}
   - component: {fileID: 5815883985936529203}
   - component: {fileID: 32675480481771596}
+  - component: {fileID: 1845487136609957441}
   m_Layer: 0
   m_Name: enemy
   m_TagString: Enemy
@@ -219,6 +220,19 @@ MonoBehaviour:
   healthDelta: 10
   damageDelta: 2
   moveSpeedDelta: 1
+--- !u!114 &1845487136609957441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776548922624629997}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 237e275ebff2aad4e8facef4736f4836, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealthPresenter
+  healthBarView: {fileID: 5124071792525755345}
 --- !u!1 &1367180968462934934
 GameObject:
   m_ObjectHideFlags: 0
@@ -321,7 +335,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0.00010681152}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8249029354531191620
@@ -774,6 +788,7 @@ GameObject:
   m_Component:
   - component: {fileID: 989998268021356258}
   - component: {fileID: 753082748451176286}
+  - component: {fileID: 5124071792525755345}
   m_Layer: 5
   m_Name: HPBar
   m_TagString: Untagged
@@ -850,7 +865,21 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0.5
+  m_Value: 1
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5124071792525755345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8408628289234186253}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66b01142c9379a54a88361db83bde251, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthBarView
+  healthSlider: {fileID: 753082748451176286}
+  healthText: {fileID: 0}
